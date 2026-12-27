@@ -4,18 +4,27 @@
 
 ### Free Network & Server Management Panel · Main + Multi-Node
 
-**Latest stable release: [v0.2.5](https://github.com/hoabba3i-dev/BUB-Panel/releases/tag/v0.2.5)**
+<p>
+  <a href="#quick-install"><img alt="Quick Install" src="https://img.shields.io/badge/Quick_Install-00C8D7?style=for-the-badge&logo=linux&logoColor=white"></a>
+  <a href="https://github.com/hoabba3i-dev/BUB-Panel/releases/latest"><img alt="Latest Release v0.2.5" src="https://img.shields.io/badge/Latest_Release-v0.2.5-16A34A?style=for-the-badge&logo=github&logoColor=white"></a>
+</p>
 
-[Quick Install](#quick-install) · [Releases](https://github.com/hoabba3i-dev/BUB-Panel/releases)
-
-[Support](#donate) · [Telegram Channel](https://t.me/bub_tunnel) · [Telegram Support](https://t.me/Bubtunnel_support)
+<p>
+  <a href="#donate"><img alt="Donate" src="https://img.shields.io/badge/Donate-Support-00C8D7?style=for-the-badge"></a>
+  <a href="https://t.me/bub_tunnel"><img alt="Telegram Channel" src="https://img.shields.io/badge/Telegram-Channel-229ED9?style=for-the-badge&logo=telegram&logoColor=white"></a>
+  <a href="https://t.me/Bubtunnel_support"><img alt="Telegram Support" src="https://img.shields.io/badge/Telegram-Support-229ED9?style=for-the-badge&logo=telegram&logoColor=white"></a>
+</p>
 
 <p>
   <a href="#english"><kbd>🇬🇧 English</kbd></a>&nbsp;&nbsp;
   <a href="#persian"><kbd>🇮🇷 فارسی</kbd></a>
 </p>
 
-[Free Use License](LICENSE) · [GitHub Stars](https://github.com/hoabba3i-dev/BUB-Panel/stargazers)
+<p>
+  <a href="https://github.com/hoabba3i-dev/BUB-Panel/releases/tag/v0.2.5"><img alt="Version" src="https://img.shields.io/badge/version-0.2.5-00C8D7?style=flat-square"></a>
+  <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-Free--Use-00C8D7?style=flat-square"></a>
+  <a href="https://github.com/hoabba3i-dev/BUB-Panel/stargazers"><img alt="GitHub Stars" src="https://img.shields.io/github/stars/hoabba3i-dev/BUB-Panel?style=flat-square&logo=github"></a>
+</p>
 
 **One control plane. Multiple network services. Main server + independently managed nodes.**
 
