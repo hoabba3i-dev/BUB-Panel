@@ -4,27 +4,18 @@
 
 ### Free Network & Server Management Panel · Main + Multi-Node
 
-<p>
-  <a href="#quick-install"><img alt="Quick Install" src="https://img.shields.io/badge/Quick_Install-00C8D7?style=for-the-badge&logo=linux&logoColor=white"></a>
-  <a href="https://github.com/hoabba3i-dev/BUB-Panel/releases/latest"><img alt="Latest Release" src="https://img.shields.io/badge/Latest_Release-v0.2.1-16A34A?style=for-the-badge&logo=github&logoColor=white"></a>
-</p>
+**Latest stable release: [v0.2.5](https://github.com/hoabba3i-dev/BUB-Panel/releases/tag/v0.2.5)**
 
-<p>
-  <a href="#donate"><img alt="Donate" src="https://img.shields.io/badge/❤️_Donate-Support-00C8D7?style=for-the-badge"></a>
-  <a href="https://t.me/bub_tunnel"><img alt="Telegram Channel" src="https://img.shields.io/badge/Telegram-Channel-229ED9?style=for-the-badge&logo=telegram&logoColor=white"></a>
-  <a href="https://t.me/Bubtunnel_support"><img alt="Support" src="https://img.shields.io/badge/Telegram-Support-229ED9?style=for-the-badge&logo=telegram&logoColor=white"></a>
-</p>
+[Quick Install](#quick-install) · [Releases](https://github.com/hoabba3i-dev/BUB-Panel/releases)
+
+[Support](#donate) · [Telegram Channel](https://t.me/bub_tunnel) · [Telegram Support](https://t.me/Bubtunnel_support)
 
 <p>
   <a href="#english"><kbd>🇬🇧 English</kbd></a>&nbsp;&nbsp;
   <a href="#persian"><kbd>🇮🇷 فارسی</kbd></a>
 </p>
 
-<p>
-  <a href="https://github.com/hoabba3i-dev/BUB-Panel/releases"><img alt="Version" src="https://img.shields.io/badge/version-0.2.1-00C8D7?style=flat-square"></a>
-  <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-Free--Use-00C8D7?style=flat-square"></a>
-  <a href="https://github.com/hoabba3i-dev/BUB-Panel/stargazers"><img alt="GitHub Stars" src="https://img.shields.io/github/stars/hoabba3i-dev/BUB-Panel?style=flat-square&logo=github"></a>
-</p>
+[Free Use License](LICENSE) · [GitHub Stars](https://github.com/hoabba3i-dev/BUB-Panel/stargazers)
 
 **One control plane. Multiple network services. Main server + independently managed nodes.**
 
@@ -40,13 +31,22 @@ BUB Panel is a network and server management platform for centrally administerin
 
 The public repository contains the installer, documentation, release metadata and official runtime assets. The complete Go source tree is not published in the public Git history.
 
-### Dashboard
-
-<div align="center">
-  <img src="https://github.com/user-attachments/assets/dce63d83-78c5-4cd5-b77d-6a1d4ae722d8" alt="BUB Panel dashboard" width="720" />
-</div>
-
 ## Features
+
+### v0.2.5 — Stability & Performance Update
+
+This release is for **BUB Panel**, not BUB Tunnel. It focuses on bug fixes and performance optimization, without introducing new features.
+
+- Improved backup upload and restore handling, including Nginx limits.
+- Corrected subscription URL selection after migration and the reseller subscription-copy action.
+- Reduced unnecessary work when applying endpoint changes.
+- Fixed WireGuard and AmneziaWG peer-management and multi-device issues.
+- Corrected IKEv2 installation dependency handling and traffic-accounting issues.
+- Improved user-creation response handling and synchronization.
+
+Official release assets include obfuscated Panel and Agent binaries for Linux AMD64 and ARM64, the runtime archive, and SHA256 checksums. Release metadata is signed with Ed25519.
+
+[View v0.2.5 release](https://github.com/hoabba3i-dev/BUB-Panel/releases/tag/v0.2.5)
 
 ### Managed network services
 
@@ -70,10 +70,6 @@ The public repository contains the installer, documentation, release metadata an
 - Client configuration generation and download.
 - Bulk user operations.
 - Active-session handling according to service capabilities.
-
-<div align="center">
-  <img src="https://github.com/user-attachments/assets/441a4755-1585-4f06-b4f0-9e1742018194" alt="BUB Panel user management" width="720" />
-</div>
 
 ### Telegram Sales Bot
 
@@ -205,11 +201,20 @@ GET /api/ready
 
 مخزن عمومی شامل نصب‌کننده، مستندات و فایل‌های رسمی انتشار است. سورس کامل پروژه در تاریخچه عمومی گیت منتشر نمی‌شود.
 
-### داشبورد
+### نسخه v0.2.5 — رفع باگ و بهینه‌سازی
 
-<div align="center">
-  <img src="https://github.com/user-attachments/assets/dce63d83-78c5-4cd5-b77d-6a1d4ae722d8" alt="داشبورد BUB Panel" width="720" />
-</div>
+این به‌روزرسانی مختص **BUB Panel (باب پنل)** است، نه BUB Tunnel. تمرکز این نسخه بر رفع باگ‌ها و بهینه‌سازی عملکرد است و قابلیت جدیدی اضافه نشده است.
+
+- اصلاح مسیر آپلود و بازیابی بکاپ و محدودیت Nginx.
+- اصلاح انتخاب آدرس اشتراک پس از مهاجرت و دکمه کپی لینک اشتراک نماینده.
+- کاهش عملیات غیرضروری هنگام تغییر آدرس کانفیگ‌ها.
+- رفع مشکلات مدیریت Peer و چنددستگاهی در WireGuard و AmneziaWG.
+- اصلاح وابستگی‌های نصب IKEv2 و مشکلات حسابداری ترافیک.
+- بهبود پاسخ ساخت کاربر و همگام‌سازی.
+
+فایل‌های رسمی انتشار شامل باینری‌های مبهم‌سازی‌شده پنل و Agent برای معماری‌های AMD64 و ARM64، بسته Runtime و چک‌سام‌های SHA256 هستند. اطلاعات انتشار با Ed25519 امضا شده‌اند.
+
+[مشاهده نسخه v0.2.5](https://github.com/hoabba3i-dev/BUB-Panel/releases/tag/v0.2.5)
 
 ### سرویس‌های پشتیبانی‌شده
 
@@ -231,10 +236,6 @@ GET /api/ready
 - ساخت و دانلود فایل اتصال کاربر.
 - انجام عملیات گروهی روی کاربران.
 - مدیریت نشست‌های فعال بر اساس قابلیت هر سرویس.
-
-<div align="center">
-  <img src="https://github.com/user-attachments/assets/441a4755-1585-4f06-b4f0-9e1742018194" alt="مدیریت کاربران BUB Panel" width="720" />
-</div>
 
 ### ربات فروش تلگرام
 
@@ -366,7 +367,7 @@ GET /api/ready
 📢 **Telegram Channel:** [@bub_tunnel](https://t.me/bub_tunnel)  
 💬 **Support:** [@Bubtunnel_support](https://t.me/Bubtunnel_support)
 
-**BUB Panel v0.2.1**  
+**BUB Panel v0.2.5**  
 Free network & server management for Main + Multi-Node deployments.
 
 </div>
